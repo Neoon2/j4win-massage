@@ -77,7 +77,7 @@ export function AppHeader({ breadcrumbs = [] }: AppHeaderProps) {
                         <Sheet>
                             <SheetTrigger asChild>
                                 <Button
-                                    variant="ghost"
+                                    variant="reverse"
                                     size="icon"
                                     className="mr-2 h-[34px] w-[34px]"
                                 >
